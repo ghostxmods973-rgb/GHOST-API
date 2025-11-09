@@ -1,0 +1,6 @@
+ghost_names = {
+        "4168561293": "insta: NR_CODEX",
+        "4168563006": "NILAY IS THE BEST",
+        "4168564970": "Telegram @buyfrom_nilay",
+        "4168572018": "NILAY WILL BANNED YOU",
+        "4168575566": "FOLLOW ME"
